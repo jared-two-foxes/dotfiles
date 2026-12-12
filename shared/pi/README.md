@@ -19,12 +19,17 @@ source under `agent/extensions/` remain tracked.
 ## Delivery pipeline
 
 The research/design/implement orchestration (Scaffold-backed delivery tools,
-guard, skills and the orchestrator rules) lives in
+skills and orchestrator rules) lives in
 [jared-two-foxes/delivery-pipeline](https://github.com/jared-two-foxes/delivery-pipeline)
 and is installed as a Pi package listed in `agent/settings.json.template`:
 `pi install git:github.com/jared-two-foxes/delivery-pipeline`. It adds its rules
 to Pi's system prompt; `agent/APPEND_SYSTEM.md` holds the personal Git and GitHub
 publishing, communication and planning policy that complements them.
+
+The package no longer ships a delivery guard that intercepts edits or shell
+commands. The rules still direct the agent to use the delivery tools for source
+changes, but that is an instruction, not a runtime restriction. The pipeline
+still checks that commits match verified checkpoint history.
 
 ## Fresh installation
 

@@ -1,14 +1,22 @@
 # Pi workflow
 
-Follow the delivery rules (from the delivery-pipeline package) and APPEND_SYSTEM.md. Use /skill:init-feature to prepare an approved Scaffold feature
-from a Linear ticket or supplied requirements without executing; use
-/skill:feature-delivery for full multi-task delivery and /skill:design for
-standalone engineering design. Use Research → Design → Implement with one
-approve_feature_direction confirmation of the overall direction and local delivery
-scope. No per-issue design or execution confirmation is needed. The retained scope
-covers implementation, meaningful checks, independent review, verified checkpoints,
-final feature validation and issue recovery across sessions. Stop and discuss
-material changes to approved objectives, public behaviour or explicit constraints.
+Follow the delivery rules (from the delivery-pipeline package) and APPEND_SYSTEM.md.
+Use /skill:init-feature to prepare a Scaffold feature from a Linear ticket or
+supplied requirements and stop before implementation. Use /skill:feature-delivery
+for multi-task delivery and /skill:design for standalone engineering design.
+Use Research → Design → Implement. During preparation, init-feature calls
+approve_feature_direction with the feature's exact designRef to record scope,
+not to request or record user approval. No per-issue design or execution
+confirmation is needed. The retained scope covers implementation, meaningful
+checks, independent issue review, verified checkpoints, final checks and issue
+recovery across sessions. Stop and discuss material changes to the recorded
+objectives, public behaviour or explicit constraints; material amendments still
+require explicit user confirmation.
+
+The default feature-delivery gate is run_feature_checks: it runs full build and
+test checks and records a successful result as checked. Independent review still
+runs per issue. A separate validate_feature run adds a whole-feature independent
+review and records verified on success.
 
 Use scaffold_tasks for persistent issue state; design downward before design-finish,
 implement upward through /skill:implement-task using execute_and_review, which automatically completes and
