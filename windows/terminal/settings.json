@@ -1,10 +1,10 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": 
+    "actions":
     [
         {
-            "command": 
+            "command":
             {
                 "action": "sendInput",
                 "input": "\u001b[13;2u"
@@ -12,7 +12,7 @@
             "id": "User.sendInput.8882FD6D"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "sendInput",
                 "input": "\u001b[13;3u"
@@ -25,27 +25,23 @@
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
     "initialCols": 140,
     "initialRows": 35,
-    "keybindings": 
+    "keybindings":
     [
         {
             "id": "User.sendInput.8882FD6D",
             "keys": "shift+enter"
         },
         {
-            "id": "User.sendInput.237E8A98",
-            "keys": "alt+enter"
+            "id": "Terminal.ClosePane",
+            "keys": "ctrl+w"
         },
         {
             "id": null,
             "keys": "alt+h"
         },
         {
-            "id": "Terminal.ClosePane",
-            "keys": "ctrl+w"
-        },
-        {
-            "id": "Terminal.OpenNewTab",
-            "keys": "ctrl+t"
+            "id": "User.sendInput.237E8A98",
+            "keys": "alt+enter"
         },
         {
             "id": "Terminal.PrevTab",
@@ -54,6 +50,10 @@
         {
             "id": null,
             "keys": "ctrl+shift+d"
+        },
+        {
+            "id": "Terminal.OpenNewTab",
+            "keys": "ctrl+t"
         },
         {
             "id": null,
@@ -76,21 +76,21 @@
             "keys": "ctrl+tab"
         }
     ],
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
+    "profiles":
     {
-        "defaults": 
+        "defaults":
         {
             "bellStyle": "none",
             "closeOnExit": "graceful",
             "cursorColor": "#FFFFFF",
             "cursorShape": "bar",
-            "font": 
+            "font":
             {
                 "face": "FiraCode Nerd Font",
                 "size": 13
@@ -101,7 +101,7 @@
             "startingDirectory": "%USERPROFILE%",
             "useAcrylic": true
         },
-        "list": 
+        "list":
         [
             {
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
@@ -150,6 +150,18 @@
                 "hidden": false,
                 "name": "PowerShell 7",
                 "source": "Windows.Terminal.PowershellCore"
+            },
+            {
+                "guid": "{2c4de342-38b7-51cf-b940-2309a097f518}",
+                "hidden": true,
+                "name": "Ubuntu",
+                "source": "Windows.Terminal.Wsl"
+            },
+            {
+                "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+                "hidden": false,
+                "name": "Ubuntu",
+                "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
             }
         ]
     },
